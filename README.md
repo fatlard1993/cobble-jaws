@@ -51,9 +51,9 @@ Without Minedew Fishing there is no shark fishing; the sharks are simply in the 
 
 ## Pandorical
 
-Pandorical 15.21 or later is required on the server, and on a player's client to see sharks as sharks; the mod will not load without it on the server.
+Pandorical is required on the server, and on a player's client to see sharks as sharks; the mod will not load without it on the server, and `fabric.mod.json` names the oldest it accepts.
 
-**Without Pandorical client-side**, or with one older than 15.21, a player sees each shark as a dolphin, and it still bites like a shark. A dolphin that comes for you is a better warning than a shark you can't see.
+**Without Pandorical client-side**, or with one too old to draw a creature from its model alone, a player sees each shark as a dolphin, and it still bites like a shark. A dolphin that comes for you is a better warning than a shark you can't see.
 
 ## Development
 
