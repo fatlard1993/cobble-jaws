@@ -45,13 +45,16 @@ public final class SharkPictured implements FabricClientGameTest {
 			});
 			context.waitTicks(20);
 
-			Pictures.look(server, centre.add(5.5, -0.9, 1.4), centre.add(0, 0.2, 1.4));
-			Pictures.settle(context, connection);
-			System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-side").toAbsolutePath());
+			// The shots are a pictures run's; the swim below is checked either way.
+			if (Pictures.wanted()) {
+				Pictures.look(server, centre.add(5.5, -0.9, 1.4), centre.add(0, 0.2, 1.4));
+				Pictures.settle(context, connection);
+				System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-side").toAbsolutePath());
 
-			Pictures.look(server, centre.add(-3.2, 0.2, -3.6), centre.add(0, 0.2, 0.6));
-			Pictures.settle(context, connection);
-			System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-front").toAbsolutePath());
+				Pictures.look(server, centre.add(-3.2, 0.2, -3.6), centre.add(0, 0.2, 0.6));
+				Pictures.settle(context, connection);
+				System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-front").toAbsolutePath());
+			}
 
 			// It swims by sweeping its tail side to side, the fin a beat behind: posed as the
 			// renderer poses it, the tail turns about the upright, and never flexes up and down.
@@ -75,6 +78,7 @@ public final class SharkPictured implements FabricClientGameTest {
 				return "";
 			});
 			if (!swim.isEmpty()) throw new AssertionError(swim);
+			if (!Pictures.wanted()) return;
 
 			// From above, mid-stroke.
 			server.runOnServer(s -> {
