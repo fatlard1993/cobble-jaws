@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Trapsmith", "disguise": "minecraft:villager" },
     "name": "Cobble Jaws",
     "icon": "cobble-jaws-justfatlard:shark_spawn_egg",
     "about": [
