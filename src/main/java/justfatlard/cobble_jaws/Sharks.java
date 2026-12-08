@@ -17,6 +17,7 @@ import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.animal.AgeableWaterCreature;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.levelgen.Heightmap;
 
@@ -63,7 +64,8 @@ public final class Sharks {
 			.vanillaFallback(EntityTypes.DOLPHIN));
 		PandoricalApi.content().registerItem(EGG_ID.toString(), new ItemRegistration());
 
+		// Among vanilla's water creatures, which the tab keeps alphabetical: after the salmon
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS)
-			.register(output -> output.accept(SPAWN_EGG));
+			.register(output -> output.insertAfter(Items.SALMON_SPAWN_EGG, SPAWN_EGG));
 	}
 }
