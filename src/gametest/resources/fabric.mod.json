@@ -10,7 +10,8 @@
 		"fabric-client-gametest": [
 			"justfatlard.cobble_jaws.gametest.SmokeTest",
 			"justfatlard.cobble_jaws.gametest.SharkBehaviour",
-			"justfatlard.cobble_jaws.gametest.SharkPictured"
+			"justfatlard.cobble_jaws.gametest.SharkPictured",
+			"justfatlard.cobble_jaws.gametest.CreativeTabPlacing"
 		]
 	},
 	"depends": {
