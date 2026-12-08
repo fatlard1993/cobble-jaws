@@ -48,7 +48,7 @@ public final class Sharks {
 
 	public static final Item SPAWN_EGG = new SpawnEggItem(new Item.Properties()
 		.setId(ResourceKey.create(Registries.ITEM, EGG_ID))
-		.spawnEgg(SHARK));
+		.spawns(SHARK));
 
 	/** The shark's own body and how it moves, from {@code generate_textures.py}. */
 	public static final Identifier MODEL = Identifier.fromNamespaceAndPath(Main.MOD_ID, "shark");
