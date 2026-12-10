@@ -1,0 +1,16 @@
+{
+  "sound": "minecraft:block.bone_block.break",
+  "volume": 0.9,
+  "pitch": [0.6, 0.7],
+  "release": 0.3,
+  "layers": [
+    { "sound": "minecraft:block.bone_block.break" },
+    { "sound": "minecraft:block.wet_sponge.step", "volume": 0.7, "pitch": 0.7, "delay": 1 }
+  ],
+  "pattern": [
+    { "delay": 0 },
+    { "delay": 5, "pitch": 1.06, "volume": 0.8 },
+    { "delay": 10, "pitch": 0.94, "volume": 0.6 }
+  ],
+  "subtitle": "subtitles.cobble-jaws-justfatlard.shark.feed"
+}

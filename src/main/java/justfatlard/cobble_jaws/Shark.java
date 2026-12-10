@@ -2,6 +2,7 @@ package justfatlard.cobble_jaws;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.FluidTags;
@@ -208,7 +209,7 @@ public class Shark extends AgeableWaterCreature {
 			this.setYRot(this.random.nextFloat() * 360F);
 			this.setOnGround(false);
 			this.needsSync = true;
-			this.playSound(SoundEvents.SALMON_FLOP, this.getSoundVolume(), this.getVoicePitch());
+			this.playSound(THRASH, this.getSoundVolume(), 1.0F);
 		}
 	}
 
@@ -251,7 +252,19 @@ public class Shark extends AgeableWaterCreature {
 		return Component.translatableWithFallback(this.getType().getDescriptionId(), "Shark");
 	}
 
-	// A shark makes no sound of its own until it is hurt. A big fish's voice, pitched down.
+	// A shark makes no sound of its own until it is hurt, and then its own: composed from wet slaps
+	// and thuds in assets/cobble-jaws-justfatlard/composed/, never a salmon's or a dolphin's voice,
+	// which would tell a player one of those was there. A client without Pandorical hears nothing.
+
+	public static final SoundEvent THRASH = composed("thrash");
+	public static final SoundEvent HURT = composed("hurt");
+	public static final SoundEvent DEATH = composed("death");
+	public static final SoundEvent BITE = composed("bite");
+	public static final SoundEvent FEED = composed("feed");
+
+	private static SoundEvent composed(String name) {
+		return SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Main.MOD_ID, name));
+	}
 
 	@Override
 	protected @Nullable SoundEvent getAmbientSound() {
@@ -260,26 +273,22 @@ public class Shark extends AgeableWaterCreature {
 
 	@Override
 	protected SoundEvent getHurtSound(DamageSource source) {
-		return SoundEvents.SALMON_HURT;
+		return HURT;
 	}
 
 	@Override
 	protected SoundEvent getDeathSound() {
-		return SoundEvents.SALMON_DEATH;
+		return DEATH;
 	}
 
 	@Override
 	protected SoundEvent getSwimSound() {
-		return SoundEvents.DOLPHIN_SWIM;
+		return SoundEvents.GENERIC_SWIM;
 	}
 
 	@Override
 	protected SoundEvent getSwimSplashSound() {
-		return SoundEvents.DOLPHIN_SPLASH;
+		return SoundEvents.GENERIC_SPLASH;
 	}
 
-	@Override
-	public float getVoicePitch() {
-		return super.getVoicePitch() * 0.6F;
-	}
 }

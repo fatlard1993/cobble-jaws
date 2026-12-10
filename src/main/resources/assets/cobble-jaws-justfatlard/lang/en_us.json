@@ -1,4 +1,9 @@
 {
 	"entity.cobble-jaws-justfatlard.shark": "Shark",
-	"item.cobble-jaws-justfatlard.shark_spawn_egg": "Shark Spawn Egg"
+	"item.cobble-jaws-justfatlard.shark_spawn_egg": "Shark Spawn Egg",
+	"subtitles.cobble-jaws-justfatlard.shark.thrash": "Shark thrashes",
+	"subtitles.cobble-jaws-justfatlard.shark.hurt": "Shark hurts",
+	"subtitles.cobble-jaws-justfatlard.shark.death": "Shark dies",
+	"subtitles.cobble-jaws-justfatlard.shark.bite": "Shark bites",
+	"subtitles.cobble-jaws-justfatlard.shark.feed": "Shark feeds"
 }

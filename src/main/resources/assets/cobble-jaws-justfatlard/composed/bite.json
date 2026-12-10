@@ -1,0 +1,16 @@
+{
+  "sound": "minecraft:block.bone_block.hit",
+  "volume": 1.0,
+  "pitch": [0.6, 0.72],
+  "release": 0.25,
+  "layers": [
+    { "sound": "minecraft:block.bone_block.hit" },
+    { "sound": "minecraft:item.trident.hit", "volume": 0.7, "pitch": 0.6 },
+    { "sound": "minecraft:block.wet_sponge.break", "volume": 0.6, "pitch": 0.8, "delay": 1 }
+  ],
+  "pattern": [
+    { "delay": 0 },
+    { "delay": 4, "pitch": 0.92, "volume": 0.7 }
+  ],
+  "subtitle": "subtitles.cobble-jaws-justfatlard.shark.bite"
+}
