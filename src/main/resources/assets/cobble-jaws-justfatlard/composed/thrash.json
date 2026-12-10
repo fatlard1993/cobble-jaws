@@ -1,0 +1,12 @@
+{
+  "sound": "minecraft:block.wet_sponge.place",
+  "volume": 0.9,
+  "pitch": [0.55, 0.7],
+  "release": 0.3,
+  "layers": [
+    { "sound": "minecraft:block.wet_sponge.place" },
+    { "sound": "minecraft:block.slime_block.hit", "volume": 0.7, "pitch": 0.6, "delay": 1 },
+    { "sound": "minecraft:block.mud.step", "volume": 0.6, "pitch": 0.8, "delay": 2, "bass": 0.6 }
+  ],
+  "subtitle": "subtitles.cobble-jaws-justfatlard.shark.thrash"
+}

@@ -146,8 +146,8 @@ public final class SharkBites implements Quarry {
 		level.sendParticles(ParticleTypes.SPLASH, origin.x, origin.y, origin.z, 40, 0.8, 0.2, 0.8, 0.2);
 		level.playSound(null, origin.x, origin.y, origin.z, SoundEvents.PLAYER_SPLASH_HIGH_SPEED,
 			SoundSource.HOSTILE, 1.0F, 0.7F);
-		level.playSound(null, origin.x, origin.y, origin.z, SoundEvents.DOLPHIN_ATTACK,
-			SoundSource.HOSTILE, 1.0F, 0.6F);
+		level.playSound(null, origin.x, origin.y, origin.z, Shark.BITE,
+			SoundSource.HOSTILE, 1.0F, 1.0F);
 
 		Awards.biggerBoat(player);
 		return true;

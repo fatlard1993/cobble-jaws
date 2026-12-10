@@ -1,0 +1,18 @@
+{
+  "sound": "minecraft:block.slime_block.break",
+  "volume": 1.0,
+  "pitch": [0.42, 0.5],
+  "release": 1.0,
+  "treble": 0.5,
+  "layers": [
+    { "sound": "minecraft:block.slime_block.break" },
+    { "sound": "minecraft:block.mud.break", "volume": 0.8, "pitch": 0.6, "delay": 2 },
+    { "sound": "minecraft:block.wet_sponge.break", "volume": 0.6, "pitch": 0.75, "delay": 4 }
+  ],
+  "pattern": [
+    { "delay": 0 },
+    { "delay": 9, "pitch": 0.9, "volume": 0.6 },
+    { "delay": 20, "pitch": 0.82, "volume": 0.35 }
+  ],
+  "subtitle": "subtitles.cobble-jaws-justfatlard.shark.death"
+}

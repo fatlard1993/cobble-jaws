@@ -1,0 +1,13 @@
+{
+  "sound": "minecraft:block.slime_block.hit",
+  "volume": 1.0,
+  "pitch": [0.5, 0.62],
+  "release": 0.35,
+  "treble": 0.6,
+  "layers": [
+    { "sound": "minecraft:block.slime_block.hit" },
+    { "sound": "minecraft:block.wet_sponge.hit", "volume": 0.8, "pitch": 0.7 },
+    { "sound": "minecraft:item.trident.hit", "volume": 0.5, "pitch": 0.55, "delay": 1 }
+  ],
+  "subtitle": "subtitles.cobble-jaws-justfatlard.shark.hurt"
+}

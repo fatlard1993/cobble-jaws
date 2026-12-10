@@ -3,7 +3,6 @@ package justfatlard.cobble_jaws;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
@@ -24,7 +23,7 @@ public final class Feeding {
 			if (!(source.getEntity() instanceof Shark shark) || !Shark.isPrey(entity)) return;
 			if (!(entity.level() instanceof ServerLevel level)) return;
 			shark.heal(MEAL);
-			level.playSound(null, shark.blockPosition(), SoundEvents.DOLPHIN_EAT, SoundSource.HOSTILE, 1.0F, 0.7F);
+			level.playSound(null, shark.blockPosition(), Shark.FEED, SoundSource.HOSTILE, 1.0F, 1.0F);
 		});
 		LootTableEvents.MODIFY_DROPS.register((table, context, drops) -> {
 			Entity dead = context.getOptional(LootContextParams.THIS_ENTITY);

@@ -55,6 +55,8 @@ Pandorical is required on the server, and on a player's client to see sharks as 
 
 **Without Pandorical client-side**, or with one too old to draw a creature from its model alone, a player sees each shark as a dolphin, and it still bites like a shark. A dolphin that comes for you is a better warning than a shark you can't see.
 
+A shark's thrash, hurt, death, bite and feeding are a voice of its own, made from wet slaps and thuds, never a salmon's or a dolphin's that would say one of those was there. A player without Pandorical client-side hears the water it moves through but not its voice.
+
 ## Development
 
 Installing and the art pipeline are in [DEVELOPMENT.md](DEVELOPMENT.md).
