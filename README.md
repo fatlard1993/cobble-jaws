@@ -2,11 +2,7 @@
 
 Sharks in the warm seas. Leave one alone and it leaves you alone. Hit it, or swim too close to its pup, and it comes for you.
 
-## What This Mod Does
-
 The ocean has dolphins, squid, fish and a turtle on the beach, and nothing in it that is a reason to look down when you are swimming. This puts a shark in the water: something that minds its own business, eats the fish, and is very much worth not annoying.
-
-Server-side; Pandorical carries the client's half.
 
 ## The Shark
 
@@ -30,11 +26,11 @@ Server-side; Pandorical carries the client's half.
 
 **Killing one** drops two or three whitefish (raw cod), cooked if it was on fire. A pup drops nothing.
 
-**There is a Shark Spawn Egg**, with the other spawn eggs in creative. `/summon cobble-jaws-justfatlard:shark` works too.
+**There is a Shark Spawn Egg**, with the other spawn eggs in creative.
 
 ## Its Own Animal
 
-A shark is `cobble-jaws-justfatlard:shark`, with its own spawns, loot and behaviour, and its own body: a tall raked dorsal fin, an upright tail with the long lobe on top, a blunt snout over a row of teeth, gill slits, and a dark back over a white belly. It swims by sweeping its tail side to side, the tail fin a beat behind, harder the faster it goes; hanging still it barely moves; and it throws its head back to bite.
+A shark is an animal of its own, with its own spawns, loot and behaviour, and its own body: a tall raked dorsal fin, an upright tail with the long lobe on top, a blunt snout over a row of teeth, gill slits, and a dark back over a white belly. It swims by sweeping its tail side to side, the tail fin a beat behind, harder the faster it goes; hanging still it barely moves; and it throws its head back to bite.
 
 ## Spawning
 
@@ -49,18 +45,26 @@ With [Minedew Fishing](https://github.com/fatlard1993/minedew-fishing) 1.1.0 or 
 
 Without Minedew Fishing there is no shark fishing; the sharks are simply in the sea.
 
-## Pandorical
+## For server owners
+
+Server-side; Pandorical carries the client's half.
+
+### Pandorical
 
 Pandorical is required on the server, and on a player's client to see sharks as sharks; the mod will not load without it on the server, and `fabric.mod.json` names the oldest it accepts.
 
-**Without Pandorical client-side**, or with one too old to draw a creature from its model alone, a player sees each shark as a dolphin, and it still bites like a shark. A dolphin that comes for you is a better warning than a shark you can't see.
+**Without Pandorical client-side**, a Java game cannot join: the shark and its egg are new to the game, and the server's registry check turns away a game that lacks them. A player who gets in without it, such as a Bedrock player through [Pandorical Geyser](https://github.com/fatlard1993/pandorical-geyser), or one whose Pandorical is too old to draw a creature from its model alone, sees each shark as a dolphin, and it still bites like a shark. A dolphin that comes for you is a better warning than a shark you can't see.
 
 A shark's thrash, hurt, death, bite and feeding are a voice of its own, made from wet slaps and thuds, never a salmon's or a dolphin's that would say one of those was there. A player without Pandorical client-side hears the water it moves through but not its voice.
 
-## Development
+### Commands
+
+A shark is `cobble-jaws-justfatlard:shark`, so `/summon cobble-jaws-justfatlard:shark` makes one.
+
+### Development
 
 Installing and the art pipeline are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
