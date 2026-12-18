@@ -4,6 +4,8 @@
 
 Sharks in the warm seas. Leave one alone and it leaves you alone. Hit it, or swim too close to its pup, and it comes for you.
 
+![A shark and its pup swimming over a sunken shipwreck, seen from under the water](screenshots/shark.jpg)
+
 The ocean has dolphins, squid, fish and a turtle on the beach, and nothing in it that is a reason to look down when you are swimming. This puts a shark in the water: something that minds its own business, eats the fish, and is very much worth not annoying.
 
 ## The shark

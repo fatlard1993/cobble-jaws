@@ -25,7 +25,7 @@ python3 generate_icon.py
 
 `generate_textures.py` writes the shark's model (`pandorical/entity_models/shark.json`) and paints its skin (`textures/entity/shark.png`) from one table of boxes, so a box cannot move on the sheet without its paint moving with it. The model's `animation` block names the part that turns where the shark looks and the three animations in `animations/` - `shark_idle`, `shark_swim` and `shark_bite` - which sweep the tail side to side with the fin a beat behind; Pandorical plays them, and nothing else moves the shark. It also recolours the dolphin spawn egg into the shark's.
 
-`SharkPictured` photographs an adult and a pup, side on and from ahead, into `build/run/clientGameTest/screenshots/`: the way to see a change to the model.
+`SharkPictured` photographs an adult and a pup, side on, from ahead and from above, into `build/run/clientGameTest/screenshots/` with `-Ppictures`: the way to see a change to the model. `Showcase` takes the readme's picture, a shark and its pup under a generated sea, into `screenshots/` with `-Ppictures` (run `mc-shots` over it before it is committed).
 
 `generate_icon.py` paints a fin over a sea tinted from the vanilla water texture.
 

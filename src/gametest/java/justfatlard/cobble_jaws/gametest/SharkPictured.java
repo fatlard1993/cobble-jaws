@@ -20,8 +20,8 @@ import net.minecraft.world.phys.Vec3;
 /**
  * A shark and its pup, for the eye: side on, from ahead and above, and from overhead mid-stroke.
  * Held still in clear air, because water tints everything blue and the point is the shape. Taken as
- * {@code shark-side}, {@code shark-front} and {@code shark-above}; with {@code -Ppictures} they are
- * kept in this repo's {@code screenshots/}.
+ * {@code shark-side}, {@code shark-front} and {@code shark-above} with {@code -Ppictures}, into the
+ * run folder only: the readme's picture is Showcase's.
  */
 public final class SharkPictured implements FabricClientGameTest {
 
@@ -49,11 +49,11 @@ public final class SharkPictured implements FabricClientGameTest {
 			if (Pictures.wanted()) {
 				Pictures.look(server, centre.add(5.5, -0.9, 1.4), centre.add(0, 0.2, 1.4));
 				Pictures.settle(context, connection);
-				System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-side").toAbsolutePath());
+				System.out.println("[cobble-jaws test] picture " + take(context, connection, "shark-side").toAbsolutePath());
 
 				Pictures.look(server, centre.add(-3.2, 0.2, -3.6), centre.add(0, 0.2, 0.6));
 				Pictures.settle(context, connection);
-				System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-front").toAbsolutePath());
+				System.out.println("[cobble-jaws test] picture " + take(context, connection, "shark-front").toAbsolutePath());
 			}
 
 			// It swims by sweeping its tail side to side, the fin a beat behind: posed as the
@@ -89,8 +89,15 @@ public final class SharkPictured implements FabricClientGameTest {
 			Pictures.look(server, centre.add(0.01, 5.5, 1.4), centre.add(0, 0, 1.4));
 			context.waitTicks(5);
 			Pictures.settle(context, connection);
-			System.out.println("[cobble-jaws test] picture " + Pictures.shoot(context, connection, "shark-above").toAbsolutePath());
+			System.out.println("[cobble-jaws test] picture " + take(context, connection, "shark-above").toAbsolutePath());
 		}
+	}
+
+	/** Settled and taken, but left in the run folder: these are for looking over a change to the model. */
+	private static java.nio.file.Path take(ClientGameTestContext context, TestServerConnection connection, String name) {
+		Pictures.settle(context, connection);
+		return context.takeScreenshot(net.fabricmc.fabric.api.client.gametest.v1.screenshot.TestScreenshotOptions.of(name)
+			.withSize(Pictures.WIDTH, Pictures.HEIGHT).disableCounterPrefix());
 	}
 
 	/** Still, level, nose toward -z, hanging where it was put. */
