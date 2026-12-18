@@ -1,6 +1,6 @@
 # Cobble Jaws
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/cobble-jaws"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/cobble-jaws"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Sharks in the warm seas. Leave one alone and it leaves you alone. Hit it, or swim too close to its pup, and it comes for you.
 
