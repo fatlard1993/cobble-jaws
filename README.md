@@ -6,7 +6,7 @@ Sharks in the warm seas. Leave one alone and it leaves you alone. Hit it, or swi
 
 The ocean has dolphins, squid, fish and a turtle on the beach, and nothing in it that is a reason to look down when you are swimming. This puts a shark in the water: something that minds its own business, eats the fish, and is very much worth not annoying.
 
-## The Shark
+## The shark
 
 | | Shark | Dolphin, for comparison |
 |---|---|---|
@@ -30,7 +30,7 @@ The ocean has dolphins, squid, fish and a turtle on the beach, and nothing in it
 
 **There is a Shark Spawn Egg**, with the other spawn eggs in creative.
 
-## Its Own Animal
+## Its own animal
 
 A shark is an animal of its own, with its own spawns, loot and behaviour, and its own body: a tall raked dorsal fin, an upright tail with the long lobe on top, a blunt snout over a row of teeth, gill slits, and a dark back over a white belly. It swims by sweeping its tail side to side, the tail fin a beat behind, harder the faster it goes; hanging still it barely moves; and it throws its head back to bite.
 
@@ -38,7 +38,7 @@ A shark is an animal of its own, with its own spawns, loot and behaviour, and it
 
 Sharks are added on top of the dolphins, not in place of them: half as common as dolphins in the warm seas and as common as them in the open ocean, in pods of one or two.
 
-## Fishing For Them
+## Fishing for them
 
 With [Minedew Fishing](https://github.com/fatlard1993/minedew-fishing) 1.1.0 or later installed, a shark can take your bait wherever sharks live: about one bite in thirty, and one in sixteen in deep water. It fights its own way on the bar, with hard lunges and every so often a frenzy, and its size is rolled like any fish's, with rain, night and deep water all pushing it bigger.
 
@@ -49,7 +49,7 @@ Without Minedew Fishing there is no shark fishing; the sharks are simply in the 
 
 ## For server owners
 
-Server-side; Pandorical carries the client's half.
+Server-side, with [Fabric API](https://modrinth.com/mod/fabric-api) beside it; [Pandorical](https://github.com/fatlard1993/pandorical) carries the client's half.
 
 ### Pandorical
 
