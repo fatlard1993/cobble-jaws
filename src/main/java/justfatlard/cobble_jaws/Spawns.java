@@ -13,13 +13,13 @@ import net.minecraft.world.level.biome.Biomes;
 /**
  * Putting sharks in the seas dolphins live in, on top of the dolphins.
  *
- * <p>One spawn entry each, at weight 1 in pods of one or two: half as common as dolphins in the
- * warm seas, where a dolphin's weight is 2, and as common in the open ocean, where it is 1.
+ * <p>One spawn entry each, at weight 2 in pods of one or two: as common as dolphins in the warm
+ * seas, where a dolphin's weight is 2, and twice as common in the open ocean, where it is 1.
  */
 public final class Spawns {
 	private Spawns() {}
 
-	private static final int WEIGHT = 1;
+	private static final int WEIGHT = 2;
 	private static final int MIN_GROUP = 1;
 	private static final int MAX_GROUP = 2;
 

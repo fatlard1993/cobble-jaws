@@ -28,7 +28,7 @@ A shark is an animal of its own, with its own spawns, loot and behaviour, and it
 
 ## Spawning
 
-Sharks are added on top of the dolphins, not in place of them: half as common as dolphins in the warm seas and as common as them in the open ocean, in pods of one or two.
+Sharks are added on top of the dolphins, not in place of them: as common as dolphins in the warm seas and twice as common as them in the open ocean, in pods of one or two.
 
 ## With Follow Me
 
