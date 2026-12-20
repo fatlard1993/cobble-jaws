@@ -29,3 +29,7 @@ A shark is an animal of its own, with its own spawns, loot and behaviour, and it
 ## Spawning
 
 Sharks are added on top of the dolphins, not in place of them: half as common as dolphins in the warm seas and as common as them in the open ocean, in pods of one or two.
+
+## With Follow Me
+
+With [Follow Me](https://github.com/fatlard1993/follow-me) installed, a player riding along behind somebody across the ocean, the deep ocean or the lukewarm seas rides a shark, cut down to a block and a bit across.
