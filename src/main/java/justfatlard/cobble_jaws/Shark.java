@@ -95,6 +95,8 @@ public class Shark extends AgeableWaterCreature {
 
 	public Shark(EntityType<? extends Shark> type, Level level) {
 		super(type, level);
+		// The game sizes a mob again only when its scale changes, and a shark of the smallest size never does
+		this.refreshDimensions();
 		this.moveControl = new SmoothSwimmingMoveControl(this, 85, 10, 0.02F, 0.1F, true);
 		this.lookControl = new SmoothSwimmingLookControl(this, 10);
 	}

@@ -56,6 +56,9 @@ public final class SharkBehaviour implements FabricClientGameTest {
 				ServerLevel level = s.overworld();
 				Shark made = spawn(level, tank.offset(3, 2, 3), false);
 				check(made.getScale() > 1.1F, "a shark is dolphin-sized: " + made.getScale());
+				float tall = EntityTypes.DOLPHIN.getHeight() * Shark.WILD_SCALE;
+				check(Math.abs(made.getBoundingBox().getYsize() - tall) < 0.01,
+					"a shark is hit as if " + made.getBoundingBox().getYsize() + " tall, not " + tall);
 				check(made.getMaxHealth() > 20F, "a shark is as frail as a dolphin: " + made.getMaxHealth());
 				check("Shark".equals(made.getName().getString()), "a shark is called " + made.getName().getString());
 				check(made.canBreatheUnderwater(), "a shark has to come up for air");
