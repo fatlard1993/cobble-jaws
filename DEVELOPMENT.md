@@ -12,7 +12,7 @@ Compiles against Pandorical's working tree as a subproject, and against minedew-
 
 ## Installing
 
-Server-side. Drop the jar in the server's `mods/` alongside Pandorical 15.21 or later, which is the version that lets a mod add an entity with a body of its own. Players need Pandorical 15.21 client-side to see sharks as sharks; without it they are shown dolphins.
+Server-side. Drop the jar in the server's `mods/` alongside Pandorical 15.21 or later, which is the version that lets a mod add an entity with a body of its own. Players need Pandorical on their own game to join, and 15.21 of it to see sharks as sharks.
 
 Shark fishing needs minedew-fishing 1.1.0 or later, the version that opened its bite to other mods. An older one is refused at load rather than crashing on the first bite.
 
