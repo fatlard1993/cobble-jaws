@@ -2,10 +2,14 @@ package justfatlard.cobble_jaws.gametest;
 
 import java.util.List;
 import java.util.Map;
+import justfatlard.cobble_jaws.Sharks;
+import justfatlard.pandorical.gametest.CreativePlacing;
 import justfatlard.pandorical.gametest.Smoke;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Items;
 
 /**
  * This mod loads, its mixins bind, and a world comes up with it installed.
@@ -15,10 +19,14 @@ import net.minecraft.resources.Identifier;
  * salmon or a dolphin is about.
  */
 public final class SmokeTest implements FabricClientGameTest {
+	private static final String MOD_ID = "cobble-jaws-justfatlard";
 
 	@Override
 	public void runTest(ClientGameTestContext context) {
 		Smoke.run(context, "cobble-jaws-justfatlard", session -> {
+			CreativePlacing.check(session, MOD_ID)
+				.after(CreativeModeTabs.SPAWN_EGGS, Items.SALMON_SPAWN_EGG, Sharks.SPAWN_EGG)
+				.verify();
 			// Each has to load, keep its pattern, and name only sounds the game has.
 			// Pandorical's client classes are not on this test's compile path, so it is asked by name.
 			for (var voice : Map.of("thrash", 1, "hurt", 1, "death", 3, "bite", 2, "feed", 3).entrySet()) {
